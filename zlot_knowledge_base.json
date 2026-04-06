@@ -1,0 +1,444 @@
+{
+  "knowledge_base": {
+    "title": "Zlot Support Bot Q&A Knowledge Base",
+    "topics": [
+      {
+        "id": 1,
+        "question": "What bonus can I claim as a new user?",
+        "related_questions": [
+          "Is there a welcome bonus for new users?",
+          "How much bonus do I get on my first deposit?",
+          "Can I get a bonus if I'm a first-time player?",
+          "What's included in the 375% welcome package?",
+          "Are there bonus offers for new members?"
+        ],
+        "answer": "As a new member of Zlot, you are eligible for our 375% Welcome Bonus. To qualify, you need to make a minimum deposit of 100₺. The structure includes: 100% on your first deposit (100–1,000₺), 125% on your second loss, 150% on your third loss. The total bonus value adds up to 375%.",
+        "turnover_requirements": {
+          "multiplier": "10x",
+          "breakdown": {
+            "sports": "5x (min. 1.50 odds)",
+            "slots": "10x",
+            "live_casino": "15x"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "question": "How do I claim a lost bonus?",
+        "related_questions": [
+          "Where can I request a lost bonus?",
+          "How can I apply for my loss bonus?",
+          "I didn't get my bonus after a loss — what should I do?",
+          "How does the lost bonus system work?",
+          "What's the process to claim a lost bonus?"
+        ],
+        "answer": "You can request a lost bonus under 'My Bonuses' in the VIP Club section.",
+        "eligibility_criteria": {
+          "balance_below": "5₺",
+          "no_open_bets": true,
+          "deposits_exceed_withdrawals_last_24h": true
+        }
+      },
+      {
+        "id": 3,
+        "question": "Why was my lost bonus request denied?",
+        "related_questions": [
+          "Why am I not eligible for the lost bonus?",
+          "What disqualifies me from getting a loss bonus?",
+          "I met the criteria — why was my loss bonus rejected?",
+          "What are the reasons for lost bonus denial?",
+          "Could my withdrawal history affect my bonus claim?"
+        ],
+        "answer": "Lost bonus requests are denied if: withdrawal amount is greater than deposit amount in the last 24 hours, you have open bets, or your balance is above 5₺. Ensure you meet all criteria before submitting a claim via the VIP Club section."
+      },
+      {
+        "id": 4,
+        "question": "Can I cancel my active bonus?",
+        "related_questions": [
+          "Is it possible to stop a bonus that's currently active?",
+          "What happens if I cancel my bonus?",
+          "Will I lose my bonus if I remove it?",
+          "Can I reverse a bonus activation?",
+          "Can support cancel my bonus for me?"
+        ],
+        "answer": "Yes, you may cancel your active bonus. However, cancellation is irreversible and comes with no refund. Confirm your choice before proceeding."
+      },
+      {
+        "id": 5,
+        "question": "What are the bonus wagering requirements?",
+        "related_questions": [
+          "How much do I need to bet to unlock my bonus?",
+          "What is the turnover requirement for bonuses?",
+          "Do slots and sports count toward bonus wagering?",
+          "How do I complete the bonus rollover?",
+          "What are the betting rules for bonus withdrawals?"
+        ],
+        "answer": "To unlock and withdraw bonus funds, you must complete a 10x turnover. For example, a 100₺ bonus requires 1,000₺ in bets.",
+        "contribution_by_game": {
+          "slots": "25%",
+          "sports": "100% (min. odds 1.10)"
+        }
+      },
+      {
+        "id": 6,
+        "question": "What should I do if my promo code is expired?",
+        "related_questions": [
+          "My bonus code isn't working — what can I do?",
+          "Can I still get a reward if my code has expired?",
+          "Is there any alternative bonus for expired promo codes?",
+          "Where can I find valid promo codes?",
+          "Can I get another chance if the promo code is invalid?"
+        ],
+        "answer": "If your promo code is expired, Zlot may offer you a special chance bonus as an alternative. For the latest promotions, join the official Telegram channel: @OfficialChannel."
+      },
+      {
+        "id": 7,
+        "question": "What are the VIP levels and rewards?",
+        "related_questions": [
+          "What do I get as a Bronze or Gold VIP?",
+          "How do VIP rewards work on Zlot?",
+          "Are there daily bonuses for VIPs?",
+          "What is the benefit of upgrading VIP levels?",
+          "How can I access VIP privileges?"
+        ],
+        "answer": "Zlot offers the following VIP rewards:",
+        "vip_levels": {
+          "bronze": "Daily bonus up to 250₺ (requires 10x turnover)",
+          "gold": "Unlimited withdrawal privileges"
+        },
+        "note": "Check your VIP level in the 'My Profile' section."
+      },
+      {
+        "id": 8,
+        "question": "How does the weekly loss bonus work?",
+        "related_questions": [
+          "When can I claim the weekly loss bonus?",
+          "What's the minimum loss required for the weekly bonus?",
+          "Can I claim a bonus for my weekly losses?",
+          "How is the 5,000₺ loss calculated?",
+          "Is the weekly loss bonus automatic?"
+        ],
+        "answer": "The Weekly Loss Bonus is only claimable on Mondays. To qualify, you must have lost at least 5,000₺ in the past 7 days."
+      },
+      {
+        "id": 9,
+        "question": "When will I receive my daily bonus?",
+        "related_questions": [
+          "What time is the daily bonus credited?",
+          "Do I get a bonus every day I play?",
+          "What qualifies me for today's bonus?",
+          "I deposited yesterday — will I get a bonus now?",
+          "Does the bonus reset at midnight?"
+        ],
+        "answer": "Daily bonuses are credited after 00:00, but only if you made a qualifying deposit on the previous day."
+      },
+      {
+        "id": 10,
+        "question": "Are manual bonus additions allowed?",
+        "related_questions": [
+          "Can support give me a bonus manually?",
+          "Are there any exceptions to manual bonus rules?",
+          "I didn't receive my bonus — can it be added manually?",
+          "Can I request a manual top-up?",
+          "Is there any way to get a bonus outside of promos?"
+        ],
+        "answer": "No, manual bonus additions are not permitted. However, you can still claim rewards through deposit-based promotions, Telegram codes (@OfficialChannel), and VIP bonuses."
+      },
+      {
+        "id": 11,
+        "question": "Do you offer investment-free bonuses?",
+        "answer": "No, Zlot does not offer investment-free (trial) bonuses. Instead, users are encouraged to try the 375% Welcome Bonus, available on deposits of 100₺ or more."
+      },
+      {
+        "id": 12,
+        "question": "How can I check the status of my pending deposit?",
+        "answer": "Please wait 5–10 minutes after making a deposit. If the amount still doesn't appear, email support at destek@zlot.com with your transaction details and receipt."
+      },
+      {
+        "id": 13,
+        "question": "What should I do if my withdrawal is delayed or rejected?",
+        "answer": "Common reasons: unverified account, incomplete bonus wagering, method or daily limits exceeded. To resolve: verify your account details (name, IBAN, etc.), ensure all bonus requirements are met, retry with a valid payment method."
+      },
+      {
+        "id": 14,
+        "question": "How do I update my contact information?",
+        "answer": "Send an email to destek@zlot.com with your Username, Current Phone Number, Full Name, and New Email or GSM number. Include 'Information Update' in the subject line."
+      },
+      {
+        "id": 15,
+        "question": "How are postponed matches handled?",
+        "answer": "If a match is not played within 48 hours, bets are automatically refunded at 1.00 odds. For any updates, refer to your coupon ID in 'My Account'."
+      },
+      {
+        "id": 16,
+        "question": "What should I do if my bet hasn't been settled yet?",
+        "answer": "Provide your Bet ID from 'My Account'. If it's been less than 48 hours, please wait. If still unresolved, contact support after that period."
+      },
+      {
+        "id": 17,
+        "question": "I received incorrect odds or goal settlement. What now?",
+        "answer": "Bet results are finalized based on official league sources, provider feeds, or the relevant sports federation. This includes extra time goals unless otherwise stated."
+      },
+      {
+        "id": 18,
+        "question": "How do I recover my username?",
+        "answer": "Provide to support: full name (as registered), registered email address, last used payment method. If verified, a masked version of your username will be shared. If email is inaccessible, you may be asked to submit a transaction receipt or verify via SMS."
+      },
+      {
+        "id": 19,
+        "question": "How do I submit a self-exclusion request?",
+        "related_questions": [
+          "I want to block myself from betting",
+          "How do I take a break from using Zlot?",
+          "Can I exclude myself from games temporarily?",
+          "I need help with responsible gaming",
+          "How can I restrict my access to Zlot?"
+        ],
+        "answer": "You can choose to self-exclude from Sports, Live Casino, or Slots for periods between 6–60 months. Submit your preferences under 'My Account → Security Settings' or by contacting support."
+      },
+      {
+        "id": 20,
+        "question": "How do I check my current self-exclusion status?",
+        "answer": "Visit 'Current Self-Exclusion Actions' in your account dashboard to see if you have any active restrictions. If none are listed, no exclusion is active."
+      },
+      {
+        "id": 21,
+        "question": "What are the lottery results and prize amounts?",
+        "answer": "The winning number for the latest national lottery was 1052448.",
+        "prizes": {
+          "7_digits": "$2,500,000",
+          "last_6_digits": "$50,000",
+          "last_5_digits": "$5,000",
+          "last_4_digits": "₺500",
+          "last_3_digits": "₺100"
+        }
+      },
+      {
+        "id": 22,
+        "question": "How are lottery winners determined?",
+        "answer": "The lottery numbers are officially announced by the National Lottery Administration. Winners are decided based on how many digits match from the end of the drawn number."
+      },
+      {
+        "id": 23,
+        "question": "How do I join or view active tournaments?",
+        "answer": "You can access tournaments via the Tournament Page on the website. Click the icon on each tournament card for details about rules, participation, and prizes."
+      },
+      {
+        "id": 24,
+        "question": "How do I find games or promotions on the site?",
+        "answer": "You can access games, bonuses, and promotions directly from the home page or under specific categories like 'Sports' or 'VIP Club'."
+      },
+      {
+        "id": 25,
+        "question": "How do I contact Zlot support?",
+        "answer": "Email: destek@zlot.com. For urgent support: urgent@zlot.com. Telegram: @zlotemergency. For call requests: Use the 'Request Call' section under your account dashboard."
+      },
+      {
+        "id": 26,
+        "question": "What is VIP Club?",
+        "answer": "VIP Membership Privileges allow members to enjoy multiple benefits, including weekly and monthly loss bonuses, level-specific investment bonuses, level-up bonuses, and commission refunds."
+      },
+      {
+        "id": 27,
+        "question": "Where is the bonuses page?",
+        "answer": "When you open the website, you will find the bonus section on the upper left side under the Slotin logo."
+      },
+      {
+        "id": 28,
+        "question": "What is commission income?",
+        "answer": "Commission refund means the balance refunded to you for each participation and bet you make after reaching the first VIP level. You can request this refund from the VIP section."
+      },
+      {
+        "id": 29,
+        "question": "How can I get VIP Points?",
+        "answer": "Participations made with bonuses do not affect the turnover. You can accumulate points with your main money participation.",
+        "contribution_percentages": {
+          "casino": "10%",
+          "live_casino": "10%",
+          "games": "5% (min 1.30)",
+          "sports": "25%",
+          "virtual_betting": "25%",
+          "e_sports": "50%"
+        }
+      },
+      {
+        "id": 30,
+        "question": "Why is my VIP level not increasing?",
+        "answer": "You can access your current VIP level in 'My Profile' → 'VIP Club'. If your investment and points table reach 100% in both 'Your Current Points' and 'Your Total Deposit Amount' fields, you will move up to the next level."
+      },
+      {
+        "id": 31,
+        "question": "How can I request the Weekly Cashback Bonus?",
+        "answer": "You can request the Weekly Loss Bonus on Monday. You must not have any pending bets, and your balance must be below ₺5."
+      },
+      {
+        "id": 32,
+        "question": "How can I claim the Monthly Cashback Promotion?",
+        "answer": "You can request the bonus on the first day of the month. The Monthly Loss Bonus is added based on deposits and withdrawals in the last 30 days. You must not have any pending bets, and your balance must be below ₺5."
+      },
+      {
+        "id": 33,
+        "question": "What are Level Up Bonus details?",
+        "answer": "When you level up, you will receive the bonus amount written for the previous level. Level bonuses are processed as normal balance and automatically added to your account. You have a 2-day activation period after the bonus is defined, and you must participate within 7 days after activation."
+      },
+      {
+        "id": 34,
+        "question": "What are the Cashback Promotion details?",
+        "answer": "If you choose the 10% Loss Bonus, the added bonus amount will be transferred to your main balance after 1x participation in the games. You can withdraw a minimum of ₺200 with no maximum limit."
+      },
+      {
+        "id": 35,
+        "question": "Is cross withdrawal or deposit available?",
+        "answer": "You can withdraw or deposit using any method you like, except for crypto withdrawals. Crypto withdrawals are only allowed if you deposited using crypto."
+      },
+      {
+        "id": 36,
+        "question": "What are the Birthday Promotion details?",
+        "answer": "Birthday bonus is available starting from the 'Amateur' VIP Club level. The birthday bonus is valid across all areas. After 21x participation of the bonus amount, you can withdraw a minimum of ₺200 and a maximum of 10x the bonus amount."
+      },
+      {
+        "id": 37,
+        "question": "What are the National Lottery details?",
+        "answer": "Every ₺500 deposit earns you 1 ticket. Prizes are distributed based on the winning numbers. Tickets with the last 6, 5, 4, or 3 correct numbers may win the grand prize."
+      },
+      {
+        "id": 38,
+        "question": "What should I know about Tournaments?",
+        "answer": "All members can participate in tournaments to earn extra income. Each tournament has unique rules and requirements. Visit the Tournament page to view available tournaments and conditions."
+      },
+      {
+        "id": 39,
+        "question": "Is there any trial bonus available on Slotin?",
+        "answer": "There are no trial bonuses available on our site. To learn more about exclusive bonuses and special promotions for your first deposit, contact support or visit the promotions page."
+      },
+      {
+        "id": 40,
+        "question": "Is Slotin site legal or certified?",
+        "answer": "The Slotin website is operated by Mill Interactive B.V. under license number GLH-OCCHKTW0703062023, issued by the Government of Curaçao. It is regulated by Gaming Services Provider N.V., authorized under license number 365JAZ."
+      },
+      {
+        "id": 41,
+        "question": "How can I follow current addresses and promotions?",
+        "answer": "We recommend joining our Official Telegram channel: https://t.me/+NLGTYUw1-FFhOWU0"
+      },
+      {
+        "id": 42,
+        "question": "I don't want to receive any call or SMS notifications from Slotin. What should I do?",
+        "answer": "SMS messages are sent by our advertising provider. If you wish to stop receiving these, share your phone number with us and we will request your number be removed from the SMS list."
+      },
+      {
+        "id": 43,
+        "question": "I'm not satisfied with my winnings. What can I do?",
+        "answer": "Our games are entirely based on luck, and no interference is possible. You can benefit from our bonuses and participate in various areas to increase your winning rate."
+      },
+      {
+        "id": 44,
+        "question": "Can I change my affiliate?",
+        "answer": "No, there is no rule or feature that allows affiliate changes. This action is not supported on our site."
+      },
+      {
+        "id": 45,
+        "question": "Can I cancel a sports coupon or cash out?",
+        "answer": "We cannot manually cancel your coupon. Manual cancellation of coupons is not allowed. You can cancel your bet with the 'Cash Out' option. This option is not valid for every match."
+      },
+      {
+        "id": 46,
+        "question": "How do I activate or use a promo code?",
+        "answer": "Click on your username on the right side of the homepage, visit 'My Account', click on 'Offers & Bonuses', select 'Available', then activate your bonus using 'Enter Promo Code' and 'Apply'."
+      },
+      {
+        "id": 47,
+        "question": "How can I make an investment via ATM?",
+        "answer": "Select one of the IBAN numbers from the deposit area and send it to the IBAN you have selected. Do not forget to get your transaction receipt so that the controls can be carried out."
+      },
+      {
+        "id": 48,
+        "question": "What is the difference between normal and VIP Telegram support?",
+        "answer": "Members under level 5 are eligible for normal Telegram support. Members at level 5 and above are eligible for VIP Telegram support."
+      },
+      {
+        "id": 49,
+        "question": "What is 2FA and how is it better?",
+        "answer": "Two-Factor Authentication (2FA) adds an extra layer of security to your account. Instead of relying solely on a password, 2FA requires a second piece of information such as your phone, making it much more difficult for unauthorized users to access your account."
+      },
+      {
+        "id": 50,
+        "question": "I want to cancel my membership.",
+        "answer": "Membership cancellation is not performed on our website. If you wish, you can send an email with your request to destek@zlot.com."
+      },
+      {
+        "id": 51,
+        "question": "I forgot my username",
+        "answer": "For account security and transaction control, please state your Name, Surname and Email address so that we can retrieve your username."
+      },
+      {
+        "id": 52,
+        "question": "How to do account verification?",
+        "answer": "After logging in, click on the profile picture on the top right and click 'Verify Your Account Now'. Enter the 4-digit code sent to your registered phone number, then click Send."
+      },
+      {
+        "id": 53,
+        "question": "I am unable to get daily bonus / I can't get daily bonus",
+        "answer": "Contact our Telegram representative via: https://t.me/zlotdestektelegram"
+      },
+      {
+        "id": 54,
+        "question": "How to cancel the bonus?",
+        "answer": "To cancel a bonus, ensure you do not have any open bets. If you have an active game session, enter the game and finalize your bets. If the issue persists, contact live support."
+      },
+      {
+        "id": 55,
+        "question": "What are the conditions of the Bronze 250-day bonus?",
+        "answer": "With the Bronze VIP loyalty bonus, a daily bonus balance of 250₺ is added. With 10x turnover, a maximum of 10x the bonus will transfer to your main balance. Minimum withdrawal is ₺200.",
+        "contribution_percentages": {
+          "slots": "25%",
+          "live_casino": "20%",
+          "games": "2%"
+        },
+        "note": "Not valid in sports field."
+      },
+      {
+        "id": 56,
+        "question": "If I get the 10% deposit bonus, is there any withdrawal limit?",
+        "answer": "The 10% Deposit Bonus is valid for all your deposits up to a maximum of 100,000₺. Valid in all sections except Sports. You can withdraw a minimum of 3 times your deposit with no maximum withdrawal limit."
+      },
+      {
+        "id": 57,
+        "question": "Which games are valid for the loss bonus?",
+        "answer": "The loss bonus is only valid for the Slot area under the TAPKING provider. You must wager 10x the bonus amount. Maximum 10x the bonus will transfer to main balance. Minimum withdrawal is ₺200 with no maximum. Participation contributes 20% to bonus turnover."
+      },
+      {
+        "id": 58,
+        "question": "I have many losses, isn't there a consolation bond for me?",
+        "answer": "There is no compensation, initiative, or chance bonus system on our site. However, there are many membership benefits such as unconditional gifts, free codes, and VIP awards on our Telegram channel."
+      },
+      {
+        "id": 59,
+        "question": "In matches with extra time, does the goal scored in extra time count towards the coupon?",
+        "answer": "No, only the MATCH RESULT at the end of regular time is taken into consideration. Goals scored in extra time are not counted towards your betting coupon unless otherwise specified."
+      },
+      {
+        "id": 60,
+        "question": "I want to invest with a credit card but I can't invest.",
+        "answer": "While using KolayPay credit card method, prepaid cards such as Pokus and Tombank, foreign bank cards, and local banks like İşbank, Ziraat Bankası, and Denizbank are not supported. Cards issued by other external/private banks are currently active and accepted."
+      },
+      {
+        "id": 61,
+        "question": "I deposited the money but it hasn't arrived in my account.",
+        "answer": "Navigate to 'My Profile', select 'Send Receipt', choose your investment method, upload a screenshot of your payment receipt. You can also submit via: https://72zlot.com/tr-tr/tickets. Our finance team will review and credit your balance shortly after verifying the payment."
+      },
+      {
+        "id": 62,
+        "question": "The Porto match in my coupon was abandoned due to fog. When will the result be evaluated?",
+        "answer": "If a match is abandoned and not resumed within 48 hours, bets will be refunded at odds of 1.0. If the match is played within 48 hours, your coupon will be evaluated based on the result of the rescheduled match."
+      }
+    ],
+    "contact_info": {
+      "email": "destek@zlot.com",
+      "urgent_email": "urgent@zlot.com",
+      "telegram": "@zlotemergency",
+      "official_telegram_channel": "https://t.me/+NLGTYUw1-FFhOWU0",
+      "support_telegram": "https://t.me/zlotdestektelegram"
+    }
+  }
+}
